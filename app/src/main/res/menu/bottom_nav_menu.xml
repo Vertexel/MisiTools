@@ -1,0 +1,14 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_specs"
+        android:icon="@drawable/ic_tab_specs"
+        android:title="@string/nav_specs" />
+    <item
+        android:id="@+id/nav_inputs"
+        android:icon="@drawable/ic_tab_inputs"
+        android:title="@string/nav_inputs" />
+    <item
+        android:id="@+id/nav_files"
+        android:icon="@drawable/ic_tab_files"
+        android:title="@string/nav_files" />
+</menu>

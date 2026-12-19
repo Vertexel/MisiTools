@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">MisiTools</string>
+
+    <!-- Navigation -->
+    <string name="nav_specs">Specs</string>
+    <string name="nav_inputs">Inputs</string>
+    <string name="nav_files">Files</string>
+
+    <!-- Top bar actions -->
+    <string name="action_share_report">Share report</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_change_folder">Choose folder</string>
+    <string name="action_sort">Sort files</string>
+    <string name="action_toggle_view">Toggle grid or list view</string>
+    <string name="action_back">Navigate back</string>
+    <string name="action_open_with">Open with external app</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_info">File details</string>
+    <string name="action_wrap">Toggle word wrap</string>
+    <string name="action_share">Share file</string>
+    <string name="action_search">Search files</string>
+    <string name="action_reset_peak">Reset peak</string>
+
+    <!-- Specs screen -->
+    <string name="specs_subtitle">Hardware &amp; system inspector</string>
+    <string name="specs_ram_label">RAM</string>
+    <string name="specs_storage_label">Storage</string>
+    <string name="specs_battery_label">Battery</string>
+    <string name="specs_palette_title">Wallpaper-adaptive palette</string>
+    <string name="specs_palette_dynamic">Material You dynamic colors active</string>
+    <string name="specs_palette_fallback">Fallback precision teal palette (Android 11 or lower)</string>
+    <string name="specs_copied_toast">Hardware report copied to clipboard</string>
+
+    <!-- Inputs screen -->
+    <string name="inputs_subtitle">Max capabilities &amp; live test</string>
+    <string name="inputs_touch_title">Multi-touch &amp; pressure pad</string>
+    <string name="inputs_touch_hint">Touch with multiple fingers to test peak simultaneous inputs</string>
+    <string name="inputs_active_pointers">Active</string>
+    <string name="inputs_peak_pointers">Peak</string>
+    <string name="inputs_max_pressure">Max pressure</string>
+    <string name="inputs_max_size">Max size</string>
+    <string name="inputs_tier_label">Hardware tier</string>
+    <string name="inputs_devices_title">Connected input devices</string>
+    <string name="inputs_sensors_title">Sensor max ranges</string>
+    <string name="inputs_live_toggle">Live readout</string>
+    <string name="inputs_audio_title">Audio input capabilities</string>
+
+    <!-- Files screen -->
+    <string name="files_subtitle">storage/emulated/0</string>
+    <string name="files_connect_title">Connect device storage</string>
+    <string name="files_connect_body">Grant folder access to browse, search, and preview code, images, videos, audio, PDFs, archives, and binary files directly from /storage/emulated/0 without broad permissions.</string>
+    <string name="files_connect_button">Open Storage Folder</string>
+    <string name="files_pick_single_button">Open Single File</string>
+    <string name="files_pick_media_button">Pick Photo or Video</string>
+    <string name="files_search_hint">Search in current folder…</string>
+    <string name="files_empty_folder">This folder is empty</string>
+    <string name="files_empty_filter">No files match the current filter</string>
+    <string name="files_filter_all">All</string>
+    <string name="files_filter_code">Code</string>
+    <string name="files_filter_images">Images</string>
+    <string name="files_filter_video">Video</string>
+    <string name="files_filter_audio">Audio</string>
+    <string name="files_filter_docs">Docs</string>
+    <string name="files_filter_other">Other</string>
+    <string name="files_up_folder">Parent folder</string>
+    <string name="files_root_label">Internal Storage</string>
+
+    <!-- Viewer -->
+    <string name="viewer_code_truncated">Showing first 512 KB of a larger file for smooth scrolling.</string>
+    <string name="viewer_hex_truncated">Showing first 4 KB hex dump. Use Open With for external apps.</string>
+    <string name="viewer_pdf_prev">Previous page</string>
+    <string name="viewer_pdf_next">Next page</string>
+    <string name="viewer_audio_play">Play</string>
+    <string name="viewer_audio_pause">Pause</string>
+    <string name="viewer_audio_rewind">Rewind 10 seconds</string>
+    <string name="viewer_audio_forward">Forward 10 seconds</string>
+    <string name="viewer_audio_loop">Toggle loop</string>
+    <string name="viewer_backdrop_toggle">Toggle preview backdrop</string>
+    <string name="viewer_error_open">Unable to open this file</string>
+    <string name="viewer_no_external_app">No external app found to open this file</string>
+    <string name="viewer_copied_toast">Code copied to clipboard</string>
+    <string name="viewer_checksum_computing">Computing SHA-256…</string>
+    <string name="cd_file_thumbnail">File preview icon</string>
+    <string name="cd_pdf_page">Rendered PDF page</string>
+    <string name="cd_image_preview">Zoomable image preview</string>
+    <string name="cd_album_art">Audio album artwork</string>
+    <string name="cd_touch_pad">Interactive multi-touch test canvas</string>
+</resources>

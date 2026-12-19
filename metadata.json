@@ -1,0 +1,6 @@
+{
+  "name": "MisiTools",
+  "description": "Inspect device hardware specifications, maximum input ranges with live multi-touch testing, and browse or preview files in device storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

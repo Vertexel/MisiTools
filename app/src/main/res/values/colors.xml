@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fallback Material 3 light palette (used only when dynamic wallpaper colors are unavailable, Android < 12) -->
+    <color name="md_theme_primary">#006874</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#97F0FF</color>
+    <color name="md_theme_onPrimaryContainer">#001F24</color>
+    <color name="md_theme_secondary">#4A6267</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#CDE7EC</color>
+    <color name="md_theme_onSecondaryContainer">#051F23</color>
+    <color name="md_theme_tertiary">#525E7D</color>
+    <color name="md_theme_onTertiary">#FFFFFF</color>
+    <color name="md_theme_tertiaryContainer">#DAE2FF</color>
+    <color name="md_theme_onTertiaryContainer">#0E1B37</color>
+    <color name="md_theme_background">#F5FAFB</color>
+    <color name="md_theme_onBackground">#171D1E</color>
+    <color name="md_theme_surface">#F5FAFB</color>
+    <color name="md_theme_onSurface">#171D1E</color>
+    <color name="md_theme_surfaceVariant">#DBE4E6</color>
+    <color name="md_theme_onSurfaceVariant">#3F484A</color>
+    <color name="md_theme_outline">#6F797A</color>
+    <color name="md_theme_outlineVariant">#BFC8CA</color>
+    <color name="md_theme_surfaceContainerLowest">#FFFFFF</color>
+    <color name="md_theme_surfaceContainerLow">#EFF5F6</color>
+    <color name="md_theme_surfaceContainer">#E9EFF0</color>
+    <color name="md_theme_surfaceContainerHigh">#E3E9EA</color>
+    <color name="md_theme_surfaceContainerHighest">#DEE3E5</color>
+    <color name="md_theme_error">#BA1A1A</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+    <color name="md_theme_errorContainer">#FFDAD6</color>
+    <color name="md_theme_onErrorContainer">#410002</color>
+
+    <!-- Syntax highlighting tokens (readable on light surface) -->
+    <color name="syntax_keyword">#005B96</color>
+    <color name="syntax_string">#1E7E34</color>
+    <color name="syntax_comment">#6C757D</color>
+    <color name="syntax_number">#B45309</color>
+    <color name="syntax_annotation">#7C3AED</color>
+    <color name="syntax_tag">#0F766E</color>
+    <color name="syntax_type">#9A3412</color>
+
+    <!-- Icon brand color -->
+    <color name="ic_launcher_bg">#0F4C5C</color>
+</resources>
